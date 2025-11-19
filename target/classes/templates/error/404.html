@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" 
+    xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>404 - Seite nicht gefunden</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <style>
+        .error-container {
+            max-width: 600px;
+            margin: 100px auto;
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .error-code {
+            font-size: 72px;
+            font-weight: bold;
+            color: #d32f2f;
+            margin: 0;
+        }
+        .error-message {
+            font-size: 24px;
+            color: #666;
+            margin: 20px 0;
+        }
+        .error-description {
+            color: #999;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <h1 class="error-code">404</h1>
+        <p class="error-message">Seite nicht gefunden</p>
+        <p class="error-description">
+            Die von dir gesuchte Person oder Seite existiert nicht.
+        </p>
+        <div class="actions">
+            <a th:href="@{/persons}" class="btn-primary">Zurück zur Personen-Liste</a>
+        </div>
+    </div>
+</body>
+</html>

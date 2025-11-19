@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title th:text="${person.firstname + ' ' + person.lastname}">Person Details</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+    <div class="container">
+        <h1>Person Details</h1>
+
+        <div class="person-card">
+            <div class="person-info">
+                <div class="info-row">
+                    <span class="label">ID:</span>
+                    <span class="value" th:text="${person.id}">1</span>
+                </div>
+                <div class="info-row">
+                    <span class="label">Vorname:</span>
+                    <span class="value" th:text="${person.firstname}">Max</span>
+                </div>
+                <div class="info-row">
+                    <span class="label">Nachname:</span>
+                    <span class="value" th:text="${person.lastname}">Mustermann</span>
+                </div>
+                <div class="info-row">
+                    <span class="label">E-Mail:</span>
+                    <span class="value">
+                        <a th:href="'mailto:' + ${person.email}" th:text="${person.email}">max@example.com</a>
+                    </span>
+                </div>
+                <div class="info-row" th:if="${person.phone != null && !person.phone.isEmpty()}">
+                    <span class="label">Telefon:</span>
+                    <span class="value" th:text="${person.phone}">+49-151-12345678</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <a th:href="@{/persons/{id}/edit(id=${person.id})}" class="btn-primary">Bearbeiten</a>
+            <form th:action="@{/persons/{id}/delete(id=${person.id})}" method="post" 
+                  style="display: inline;" 
+                  onsubmit="return confirm('Person wirklich löschen?');">
+                <button type="submit" class="btn-danger">Löschen</button>
+            </form>
+            <a th:href="@{/persons}" class="btn-secondary">Zurück zur Liste</a>
+        </div>
+    </div>
+</body>
+</html>

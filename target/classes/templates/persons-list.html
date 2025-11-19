@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" 
+    xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Personen-Liste | Spring Boot Basic Tag 4</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+    <div class="container">
+        <h1>Personen-Verwaltung</h1>
+        
+        <div class="actions">
+            <a th:href="@{/persons/new}" class="btn-primary">+ Neue Person hinzufügen</a>
+        </div>
+
+        <div th:if="${persons.isEmpty()}" class="info-box">
+            <p>Noch keine Personen vorhanden. Erstelle die erste Person!</p>
+        </div>
+
+        <table th:unless="${persons.isEmpty()}">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Vorname</th>
+                    <th>Nachname</th>
+                    <th>E-Mail</th>
+                    <th>Telefon</th>
+                    <th>Aktionen</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="person : ${persons}">
+                    <td th:text="${person.id}">1</td>
+                    <td th:text="${person.firstname}">Max</td>
+                    <td th:text="${person.lastname}">Mustermann</td>
+                    <td th:text="${person.email}">max@example.com</td>
+                    <td th:text="${person.phone != null && !person.phone.isEmpty()} ? ${person.phone} : '-'">-</td>
+                    <td>
+                        <a th:href="@{/persons/{id}(id=${person.id})}" class="btn-small btn-primary">Details</a>
+                        <a th:href="@{/persons/{id}/edit(id=${person.id})}" class="btn-small btn-secondary">Bearbeiten</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer-note">
+            <p><strong>Spring Boot Basic - Tag 4:</strong> Thymeleaf Forms & MVC-Pattern</p>
+            <p><em>von Elyndra Valen, Java Fleet Systems Consulting</em></p>
+        </div>
+    </div>
+</body>
+</html>

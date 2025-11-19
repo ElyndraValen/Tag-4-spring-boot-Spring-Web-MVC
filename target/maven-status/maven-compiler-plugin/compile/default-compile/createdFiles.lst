@@ -1,0 +1,7 @@
+com/example/helloworldapi/validation/ValidGermanPhone.class
+com/example/helloworldapi/controller/CustomErrorController.class
+com/example/helloworldapi/service/PersonService.class
+com/example/helloworldapi/validation/GermanPhoneValidator.class
+com/example/helloworldapi/HelloWorldApiApplication.class
+com/example/helloworldapi/controller/PersonViewController.class
+com/example/helloworldapi/model/Person.class
