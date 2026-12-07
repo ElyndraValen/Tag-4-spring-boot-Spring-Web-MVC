@@ -6,22 +6,22 @@
 
 **NetBeans:**
 1. `File` → `Open Project`
-2. Wähle den `SpringBootBasic-Tag4` Ordner
+2. Wähle den `Tag-4-spring-boot-Spring-Web-MVC-master` Ordner
 3. Klicke auf `Open Project`
 
 **IntelliJ IDEA:**
 1. `File` → `Open`
-2. Wähle den `SpringBootBasic-Tag4` Ordner
+2. Wähle den `Tag-4-spring-boot-Spring-Web-MVC-master` Ordner
 3. Warte bis Maven die Dependencies lädt
 
 **Eclipse:**
 1. `File` → `Import` → `Existing Maven Projects`
-2. Wähle den `SpringBootBasic-Tag4` Ordner
+2. Wähle den `Tag-4-spring-boot-Spring-Web-MVC-master` Ordner
 3. Klicke auf `Finish`
 
 **VS Code:**
 1. `File` → `Open Folder`
-2. Wähle den `SpringBootBasic-Tag4` Ordner
+2. Wähle den `Tag-4-spring-boot-Spring-Web-MVC-master` Ordner
 3. Installiere die Extension "Spring Boot Extension Pack"
 
 ---

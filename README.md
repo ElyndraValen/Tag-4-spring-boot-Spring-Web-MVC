@@ -84,7 +84,7 @@ Dieses Projekt demonstriert **Production-Ready Thymeleaf Forms** mit dem komplet
 ## 📁 Projektstruktur
 
 ```
-SpringBootBasic-Tag4/
+Tag-4-spring-boot-Spring-Web-MVC-master/
 ├── src/
 │   ├── main/
 │   │   ├── java/com/example/helloworldapi/
@@ -131,8 +131,8 @@ SpringBootBasic-Tag4/
 
 ```bash
 # Falls ZIP-Datei
-unzip SpringBootBasic-Tag4.zip
-cd SpringBootBasic-Tag4
+unzip Tag-4-spring-boot-Spring-Web-MVC-master.zip
+cd Tag-4-spring-boot-Spring-Web-MVC-master
 ```
 
 ### Schritt 2: Dependencies installieren
